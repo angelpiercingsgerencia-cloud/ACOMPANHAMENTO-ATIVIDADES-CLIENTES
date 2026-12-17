@@ -1,0 +1,11 @@
+{
+  "name": "clientes-inativos",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Painel de clientes inativos ligado à API do Tiny / Olist ERP",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0"
+  }
+}

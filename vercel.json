@@ -1,0 +1,9 @@
+{
+  "outputDirectory": "public",
+  "functions": {
+    "api/sync.js": { "maxDuration": 60 }
+  },
+  "crons": [
+    { "path": "/api/sync?cron=1", "schedule": "0 9 * * *" }
+  ]
+}
